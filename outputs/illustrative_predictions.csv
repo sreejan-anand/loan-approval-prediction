@@ -1,0 +1,4 @@
+annual_income_dollars,loan_amount_dollars,dti_percent,estimated_denial_probability,predicted_label_at_50pct
+85000,245000,33,0.04358177859761617,Approved
+85000,245000,55,0.29321525942111415,Approved
+85000,245000,65,0.5309982510402189,Denied

@@ -1,0 +1,49 @@
+{
+  "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=VT&years=2024&loan_purposes=1&actions_taken=1,2,3",
+  "downloaded_rows": 6735,
+  "usable_rows": 6186,
+  "approvals": 5576,
+  "denials": 610,
+  "train_rows": 4948,
+  "test_rows": 1238,
+  "train_denials": 488,
+  "test_denials": 122,
+  "positive_class": "Denied",
+  "test_metrics": {
+    "baseline": {
+      "tn": 1116,
+      "fp": 0,
+      "fn": 122,
+      "tp": 0,
+      "accuracy": 0.901453957996769,
+      "denial_precision": 0.0,
+      "denial_recall": 0.0,
+      "denial_f1": 0.0
+    },
+    "logistic_50pct": {
+      "tn": 1109,
+      "fp": 7,
+      "fn": 100,
+      "tp": 22,
+      "accuracy": 0.9135702746365105,
+      "denial_precision": 0.7586206896551724,
+      "denial_recall": 0.18032786885245902,
+      "denial_f1": 0.2913907284768212
+    },
+    "logistic_25pct": {
+      "tn": 1068,
+      "fp": 48,
+      "fn": 77,
+      "tp": 45,
+      "accuracy": 0.8990306946688207,
+      "denial_precision": 0.4838709677419355,
+      "denial_recall": 0.36885245901639346,
+      "denial_f1": 0.4186046511627907
+    }
+  },
+  "roc_auc": 0.7011244785240026,
+  "average_precision": 0.408146273530893,
+  "python": "3.12.14",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.7.2"
+}
